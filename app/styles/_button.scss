@@ -1,0 +1,31 @@
+@use "sass:meta";
+
+.disabled,
+[disabled] {
+  &.uk-button {
+    &-default,
+    &-primary,
+    &-secondary,
+    &-danger {
+      background-color: $button-disabled-background;
+      color: $button-disabled-color;
+
+      @if meta.mixin-exists(hook-button-disabled) {
+        @include hook-button-disabled;
+      }
+    }
+
+    &-text {
+      color: $button-text-disabled-color;
+
+      @if meta.mixin-exists(hook-button-text-disabled) {
+        @include hook-button-text-disabled;
+      }
+    }
+
+    &-link {
+      color: $button-link-disabled-color;
+      text-decoration: none;
+    }
+  }
+}
