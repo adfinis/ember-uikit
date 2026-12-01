@@ -1,3 +1,10 @@
+## [9.2.3](https://github.com/adfinis/ember-uikit/compare/v9.2.2...v9.2.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **css:** copy uk-button rules for tags without `:disabled` pseudoclass ([#1553](https://github.com/adfinis/ember-uikit/issues/1553)) ([0bb0820](https://github.com/adfinis/ember-uikit/commit/0bb082064669f383516c38f81f87a7b9e2eff6ba))
+
 ## [9.2.2](https://github.com/adfinis/ember-uikit/compare/v9.2.1...v9.2.2) (2026-09-21)
 
 
