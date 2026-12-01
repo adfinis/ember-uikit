@@ -19,9 +19,9 @@ module("Unit | Utility | confirm", function (hooks) {
 
     await waitUntil(() => find(".uk-modal.uk-open"));
     assert.dom(".uk-modal-body").hasText("confirm");
-    await click(".uk-modal-footer .uk-button-primary");
     assert.dom(".uk-modal-footer .uk-button-primary").hasText("Ok");
     assert.dom(".uk-modal-footer .uk-button-default").hasText("Cancel");
+    await click(".uk-modal-footer .uk-button-primary");
 
     assert.verifySteps(["confirmed"]);
   });
